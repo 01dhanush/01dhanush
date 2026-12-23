@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" role="img" aria-labelledby="title desc">
+<title id="title">Dhanush — developer profile</title><desc id="desc">A dark terminal-inspired profile introducing Dhanush, a computer science student and builder of JANASETU.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071421"/><stop offset="1" stop-color="#0d2032"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1676c5"/><stop offset="1" stop-color="#19b6a0"/></linearGradient><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity=".25"/></filter></defs>
+<rect x="1" y="1" width="1098" height="678" rx="24" fill="url(#bg)" stroke="#203b52" stroke-width="2"/>
+<rect x="1" y="1" width="1098" height="54" rx="24" fill="#13283a"/><path d="M1 32v23h1098V32" fill="#13283a"/>
+<circle cx="29" cy="28" r="7" fill="#ff7777"/><circle cx="53" cy="28" r="7" fill="#e7b85b"/><circle cx="77" cy="28" r="7" fill="#5bc18b"/>
+<text x="550" y="34" text-anchor="middle" fill="#8fa8bd" font-family="SFMono-Regular,Consolas,monospace" font-size="14">dhanush@developer: ~</text>
+<rect x="34" y="82" width="1032" height="160" rx="18" fill="#10263a" stroke="#23435c" filter="url(#shadow)"/>
+<rect x="56" y="103" width="118" height="118" rx="24" fill="url(#accent)"/>
+<path d="M91 128h28c25 0 39 13 39 34s-14 34-39 34H91z" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round"/><path d="M105 143v38" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+<text x="204" y="130" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="15">$ whoami</text>
+<text x="204" y="174" fill="#f1f6fb" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700">Hi, I'm Dhanush.</text>
+<text x="204" y="207" fill="#a9bdce" font-family="Arial,Helvetica,sans-serif" font-size="19">Computer Science student · Aspiring software developer</text>
+<text x="1017" y="126" text-anchor="end" fill="#66849c" font-family="SFMono-Regular,Consolas,monospace" font-size="13">PROFILE / 01</text>
+<text x="55" y="282" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="15">$ neofetch --about</text>
+<rect x="34" y="300" width="498" height="245" rx="16" fill="#10263a" stroke="#23435c"/>
+<rect x="552" y="300" width="514" height="245" rx="16" fill="#10263a" stroke="#23435c"/>
+<text x="62" y="338" fill="#e6f0f8" font-family="SFMono-Regular,Consolas,monospace" font-size="16" font-weight="700">[ ABOUT ]</text>
+<text x="62" y="377" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="14">role</text><text x="170" y="377" fill="#c5d5e2" font-family="Arial,sans-serif" font-size="16">CSE student · Year 2</text>
+<text x="62" y="411" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="14">college</text><text x="170" y="411" fill="#c5d5e2" font-family="Arial,sans-serif" font-size="16">RRIT, Chikkabanavara</text>
+<text x="62" y="445" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="14">focus</text><text x="170" y="445" fill="#c5d5e2" font-family="Arial,sans-serif" font-size="16">Web &amp; software development</text>
+<text x="62" y="479" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="14">mindset</text><text x="170" y="479" fill="#c5d5e2" font-family="Arial,sans-serif" font-size="16">Learn by building</text>
+<text x="62" y="513" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="14">based in</text><text x="170" y="513" fill="#c5d5e2" font-family="Arial,sans-serif" font-size="16">Karnataka, India</text>
+<text x="580" y="338" fill="#e6f0f8" font-family="SFMono-Regular,Consolas,monospace" font-size="16" font-weight="700">[ TOOLKIT ]</text>
+<text x="580" y="377" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="14">languages</text><text x="706" y="377" fill="#c5d5e2" font-family="Arial,sans-serif" font-size="16">Python · JavaScript</text>
+<text x="580" y="411" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="14">web</text><text x="706" y="411" fill="#c5d5e2" font-family="Arial,sans-serif" font-size="16">HTML · CSS · Flask</text>
+<text x="580" y="445" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="14">data</text><text x="706" y="445" fill="#c5d5e2" font-family="Arial,sans-serif" font-size="16">SQLite</text>
+<text x="580" y="479" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="14">workflow</text><text x="706" y="479" fill="#c5d5e2" font-family="Arial,sans-serif" font-size="16">Git · GitHub · VS Code</text>
+<text x="55" y="586" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="15">$ ./current-project.sh</text>
+<rect x="34" y="604" width="1032" height="48" rx="12" fill="#103c3c" stroke="#1b625b"/>
+<circle cx="62" cy="628" r="6" fill="#49d6ae"/><text x="82" y="634" fill="#6ce2c7" font-family="SFMono-Regular,Consolas,monospace" font-size="15">building</text>
+<text x="177" y="634" fill="#effcf9" font-family="Arial,sans-serif" font-size="17" font-weight="700">JANASETU</text>
+<text x="315" y="634" fill="#a8cbc7" font-family="Arial,sans-serif" font-size="15">Digital Citizen Feedback System</text>
+<text x="1038" y="634" text-anchor="end" fill="#54d7c0" font-family="SFMono-Regular,Consolas,monospace" font-size="14">01dhanush</text>
+</svg>
