@@ -1,66 +1,82 @@
 <!-- Profile README for 01dhanush -->
 
-<h1 align="center">Hey there, I'm Dhanush 👋</h1>
-<h3 align="center">Computer Science Engineering Student | Aspiring Software Developer</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/01dhanush">
-    <img src="https://komarev.com/ghpvc/?username=01dhanush&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  </a>
-</p>
+# Hey, I'm Dhanush 👋
+
+### Computer Science Engineering Student · Aspiring Software Developer
+
+Building useful things, learning every day, and turning ideas into projects.
+
+<img src="https://komarev.com/ghpvc/?username=01dhanush&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views" />
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 I'm a 2nd-year Computer Science Engineering student.
-- 🌱 I'm learning programming and web development, one project at a time.
-- 🚀 I'm building **JANASETU**, a Digital Citizen Feedback System.
-- 💡 I enjoy turning ideas into practical projects and learning new technologies.
-- 🎯 My goal is to grow as a software developer and build solutions that make a difference.
+- 🎓 Second-year Computer Science Engineering student.
+- 🌱 Currently learning programming and web development.
+- 🚀 Building **JANASETU**, a Digital Citizen Feedback System.
+- 💡 Interested in creating practical applications that solve real-world problems.
+- 🎯 Focused on improving my skills through consistent learning and hands-on projects.
 
-## 🛠️ Technologies & Tools
+## 🧰 Tech Stack & Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,flask,sqlite,git,github,vscode" alt="Skills and tools" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,flask,sqlite,git,github,vscode" alt="Technologies and tools" />
 </p>
 
 ## 🚀 Featured Project
 
-### JANASETU — Digital Citizen Feedback System
+<table>
+  <tr>
+    <td>
+      <h3>🌐 JANASETU — Digital Citizen Feedback System</h3>
+      A web application that helps citizens submit feedback and follow its progress, making community communication more accessible.
+      <br/><br/>
+      <strong>Key features</strong>
+      <ul>
+        <li>🔐 Citizen and admin authentication</li>
+        <li>📝 Feedback submission with supporting details</li>
+        <li>📍 Location support and image uploads</li>
+        <li>📊 Status tracking from submission to resolution</li>
+      </ul>
+      <a href="https://github.com/01dhanush/digital-suggestion-box1">
+        <img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View JANASETU project" />
+      </a>
+      &nbsp;
+      <a href="https://digital-suggestion-box1.onrender.com">
+        <img src="https://img.shields.io/badge/LIVE%20DEMO-0F766E?style=for-the-badge&logo=render&logoColor=white" alt="Visit live demo" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-A web application where citizens can submit feedback and follow its progress.
+## 📊 GitHub Overview
 
-- 🔐 Citizen and admin login
-- 📝 Submit feedback with supporting details
-- 📍 Location support and image uploads
-- 📊 Track feedback status from submission to resolution
-
-<p>
-  <a href="https://github.com/01dhanush/digital-suggestion-box1">
-    <img src="https://img.shields.io/badge/Explore%20JANASETU-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore JANASETU" />
-  </a>
-</p>
-
-## 📊 GitHub at a Glance
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=01dhanush&show_icons=true&theme=tokyonight&hide_border=true" alt="Dhanush's GitHub stats" />
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=01dhanush&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Dhanush's GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=01dhanush&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=01dhanush&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=01dhanush&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
 
 ## 🤝 Connect
 
-<p>
+<p align="left">
   <a href="https://github.com/01dhanush">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
 </p>
 
 ---
 
-<p align="center"><i>Thanks for stopping by! Keep learning, keep building. 🚀</i></p>
+<div align="center">
+
+*Thanks for visiting my profile!*
+
+**Keep learning. Keep building. Keep growing.** 🚀
+
+</div>
