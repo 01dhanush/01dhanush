@@ -1,11 +1,11 @@
-<!-- Profile README for dhanushgowda1813-pixel -->
+<!-- Profile README for 01dhanush -->
 
 <h1 align="center">Hey there, I'm Dhanush 👋</h1>
 <h3 align="center">Computer Science Engineering Student | Aspiring Software Developer</h3>
 
 <p align="center">
-  <a href="https://github.com/dhanushgowda1813-pixel">
-    <img src="https://komarev.com/ghpvc/?username=dhanushgowda1813-pixel&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="https://github.com/01dhanush">
+    <img src="https://komarev.com/ghpvc/?username=01dhanush&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
   </a>
 </p>
 
@@ -37,7 +37,7 @@ A web application where citizens can submit feedback and follow its progress.
 - 📊 Track feedback status from submission to resolution
 
 <p>
-  <a href="https://github.com/dhanushgowda1813-pixel/digital-suggestion-box1">
+  <a href="https://github.com/01dhanush/digital-suggestion-box1">
     <img src="https://img.shields.io/badge/Explore%20JANASETU-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore JANASETU" />
   </a>
 </p>
@@ -45,18 +45,18 @@ A web application where citizens can submit feedback and follow its progress.
 ## 📊 GitHub at a Glance
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dhanushgowda1813-pixel&show_icons=true&theme=tokyonight&hide_border=true" alt="Dhanush's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanushgowda1813-pixel&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=01dhanush&show_icons=true&theme=tokyonight&hide_border=true" alt="Dhanush's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=01dhanush&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=dhanushgowda1813-pixel&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=01dhanush&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## 🤝 Connect
 
 <p>
-  <a href="https://github.com/dhanushgowda1813-pixel">
+  <a href="https://github.com/01dhanush">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
